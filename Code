@@ -1,0 +1,43 @@
+import sys
+import time
+
+def jalanin_lirik():
+    lirik = [
+        ("\nBut i still ", 0.08, 0.2),
+        ("Eat good ", 0.09, 0.01),
+        ("Drink good ", 0.09, 0.01),
+        ("Feel good ", 0.09, 0.01),
+        ("It's all good ", 0.07, 0.01),
+        ("Can't hear ", 0.08, 0.1),
+        ("My head ", 0.09, 0.1),
+        ("When i'm sat beside ya", 0.08, 0.1),
+        ("Fucked lungs and a liver ", 0.07, 0.01),
+        ("Good looks in the mirror ", 0.07, 0.01),
+        ("Do i feel alive, feel alive, feel alive? ", 0.07, 0.6),
+        ("Feel more like limbo ", 0.09, 0.01),
+        ("Hands out my window ", 0.09, 0.01), 
+        ("Chasin' that sunset ", 0.09, 0.01), 
+        ("That's more my tempo ", 0.09, 2),
+        ("That's more my tempo ", 0.09, 3),
+
+           
+    ]
+
+    print("\n== Limbo - Keshi ==")
+    time.sleep(0.01)
+
+    for baris_lagu, delay_karakter, delay_setelah in lirik:
+
+        # Efek mengetik per karakter
+        for karakter in baris_lagu:
+            print(karakter, end="")
+            sys.stdout.flush()
+            time.sleep(delay_karakter)
+
+        # Jeda mengikuti perpindahan nada/lirik
+        time.sleep(delay_setelah)
+        print("")
+
+    print("// Code by Fanncode ")
+
+jalanin_lirik()
